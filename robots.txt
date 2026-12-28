@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toolpage.foxlaoy.com/sitemap.xml
